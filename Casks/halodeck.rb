@@ -1,6 +1,6 @@
 cask "halodeck" do
-  version "0.1.0"
-  sha256 "b7bfc86165dcc5b1ceacfca9379a28d7f6eb693816ca7ef146a7e88cb9f608cf"
+  version "0.1.1"
+  sha256 "3a58c1da219e693a6d7b6e35fa0ff429e83029e6effaab4bf848fdecd6aaa5e2"
 
   url "https://github.com/disc/halodeck/releases/download/v#{version}/Halodeck-#{version}.zip"
   name "Halodeck"
